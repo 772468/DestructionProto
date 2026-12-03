@@ -205,12 +205,12 @@ Transform:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 330585543}
   serializedVersion: 2
-  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: 0, y: 1, z: -10}
+  m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
-  m_Father: {fileID: 0}
+  m_Father: {fileID: 1056760012}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!114 &330585547
 MonoBehaviour:
@@ -426,6 +426,61 @@ Transform:
   m_Children: []
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!1 &1056760006 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 7432891279340605292, guid: bc17984bb7ebe914393949441e906d6c, type: 3}
+  m_PrefabInstance: {fileID: 1900224045}
+  m_PrefabAsset: {fileID: 0}
+--- !u!114 &1056760007
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1056760006}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 943a5304ccea80944855146c7ad98705, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  cam: {fileID: 330585546}
+  moveSpeed: 6
+  jumpForce: 7
+  mouseSens: 0.12
+  CamDist: -5.6
+  CamHeight: 1.6
+--- !u!54 &1056760008
+Rigidbody:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1056760006}
+  serializedVersion: 4
+  m_Mass: 1
+  m_Drag: 0
+  m_AngularDrag: 0.05
+  m_CenterOfMass: {x: 0, y: 0, z: 0}
+  m_InertiaTensor: {x: 1, y: 1, z: 1}
+  m_InertiaRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ImplicitCom: 1
+  m_ImplicitTensor: 1
+  m_UseGravity: 1
+  m_IsKinematic: 0
+  m_Interpolate: 0
+  m_Constraints: 0
+  m_CollisionDetection: 0
+--- !u!4 &1056760012 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: 2998658195961661751, guid: bc17984bb7ebe914393949441e906d6c, type: 3}
+  m_PrefabInstance: {fileID: 1900224045}
+  m_PrefabAsset: {fileID: 0}
 --- !u!1 &1685345082
 GameObject:
   m_ObjectHideFlags: 0
@@ -566,7 +621,7 @@ MeshFilter:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1710633426}
   m_Mesh: {fileID: 10202, guid: 0000000000000000e000000000000000, type: 0}
---- !u!1001 &2992915997968048472
+--- !u!1001 &1900224045
 PrefabInstance:
   m_ObjectHideFlags: 0
   serializedVersion: 2
@@ -574,9 +629,13 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 0}
     m_Modifications:
+    - target: {fileID: 1849142494084225342, guid: bc17984bb7ebe914393949441e906d6c, type: 3}
+      propertyPath: 'm_Materials.Array.data[0]'
+      value: 
+      objectReference: {fileID: 2100000, guid: 23fb9cbb159055845ba886577631943b, type: 2}
     - target: {fileID: 2998658195961661751, guid: bc17984bb7ebe914393949441e906d6c, type: 3}
       propertyPath: m_LocalPosition.x
-      value: 0.062
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 2998658195961661751, guid: bc17984bb7ebe914393949441e906d6c, type: 3}
       propertyPath: m_LocalPosition.y
@@ -620,15 +679,23 @@ PrefabInstance:
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
-    m_AddedGameObjects: []
-    m_AddedComponents: []
+    m_AddedGameObjects:
+    - targetCorrespondingSourceObject: {fileID: 2998658195961661751, guid: bc17984bb7ebe914393949441e906d6c, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 330585546}
+    m_AddedComponents:
+    - targetCorrespondingSourceObject: {fileID: 7432891279340605292, guid: bc17984bb7ebe914393949441e906d6c, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 1056760008}
+    - targetCorrespondingSourceObject: {fileID: 7432891279340605292, guid: bc17984bb7ebe914393949441e906d6c, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 1056760007}
   m_SourcePrefab: {fileID: 100100000, guid: bc17984bb7ebe914393949441e906d6c, type: 3}
 --- !u!1660057539 &9223372036854775807
 SceneRoots:
   m_ObjectHideFlags: 0
   m_Roots:
-  - {fileID: 330585546}
   - {fileID: 410087041}
   - {fileID: 832575519}
-  - {fileID: 2992915997968048472}
   - {fileID: 1685345083}
+  - {fileID: 1900224045}
