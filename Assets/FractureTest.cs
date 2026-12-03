@@ -6,16 +6,18 @@ public class FractureTest : MonoBehaviour
     public InputActionReference playerInput;
     [SerializeField] GameObject currentCube;
     [SerializeField] GameObject fracturedCube;
-    // Start is called once before the first execution of Update after the MonoBehaviour is created
-    void Start()
-    {
-        
-    }
-
-    // Update is called once per frame
+    public GameObject PlayerCapsule;
     void Update()
     {
-        if (Keyboard.current.eKey.wasPressedThisFrame)
+        Ray ray = new Ray(transform.position, transform.forward);
+        RaycastHit hit;
+
+        if (Physics.Raycast(ray, out hit, PlayerCapsule.layer))
+        {
+            Debug.Log("Hitting Player");
+        }
+
+        if (Mouse.current.leftButton.wasPressedThisFrame)
         {
             currentCube.SetActive(false);   
             fracturedCube.SetActive(true);
