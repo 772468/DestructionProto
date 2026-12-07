@@ -119,6 +119,67 @@ NavMeshSettings:
     debug:
       m_Flags: 0
   m_NavMeshData: {fileID: 0}
+--- !u!1001 &217624237
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 0}
+    m_Modifications:
+    - target: {fileID: 355487197664076845, guid: deb645297316eba4a8a7ffe4d3314c0e, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: -4.14
+      objectReference: {fileID: 0}
+    - target: {fileID: 355487197664076845, guid: deb645297316eba4a8a7ffe4d3314c0e, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 0.24
+      objectReference: {fileID: 0}
+    - target: {fileID: 355487197664076845, guid: deb645297316eba4a8a7ffe4d3314c0e, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 0.040528
+      objectReference: {fileID: 0}
+    - target: {fileID: 355487197664076845, guid: deb645297316eba4a8a7ffe4d3314c0e, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 355487197664076845, guid: deb645297316eba4a8a7ffe4d3314c0e, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 355487197664076845, guid: deb645297316eba4a8a7ffe4d3314c0e, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 355487197664076845, guid: deb645297316eba4a8a7ffe4d3314c0e, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 355487197664076845, guid: deb645297316eba4a8a7ffe4d3314c0e, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 355487197664076845, guid: deb645297316eba4a8a7ffe4d3314c0e, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 355487197664076845, guid: deb645297316eba4a8a7ffe4d3314c0e, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 2134753747440857051, guid: deb645297316eba4a8a7ffe4d3314c0e, type: 3}
+      propertyPath: m_IsActive
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 3730346319552880116, guid: deb645297316eba4a8a7ffe4d3314c0e, type: 3}
+      propertyPath: m_Name
+      value: BenchDestructable
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: deb645297316eba4a8a7ffe4d3314c0e, type: 3}
 --- !u!1 &476786993
 GameObject:
   m_ObjectHideFlags: 0
@@ -342,7 +403,7 @@ Transform:
   m_GameObject: {fileID: 523901318}
   serializedVersion: 2
   m_LocalRotation: {x: 0.40821788, y: -0.23456968, z: 0.10938163, w: 0.8754261}
-  m_LocalPosition: {x: -1.8054112, y: 10.1, z: 1.0900018}
+  m_LocalPosition: {x: 0, y: 10.58, z: 0}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -420,15 +481,15 @@ PrefabInstance:
     m_Modifications:
     - target: {fileID: 1293029876712600392, guid: 2553cec8fdb3eb643bbe9f2ec880c472, type: 3}
       propertyPath: m_LocalPosition.x
-      value: -5.472956
+      value: -0
       objectReference: {fileID: 0}
     - target: {fileID: 1293029876712600392, guid: 2553cec8fdb3eb643bbe9f2ec880c472, type: 3}
       propertyPath: m_LocalPosition.y
-      value: 0.21012068
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 1293029876712600392, guid: 2553cec8fdb3eb643bbe9f2ec880c472, type: 3}
       propertyPath: m_LocalPosition.z
-      value: 5.3624444
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 1293029876712600392, guid: 2553cec8fdb3eb643bbe9f2ec880c472, type: 3}
       propertyPath: m_LocalRotation.w
@@ -482,3 +543,4 @@ SceneRoots:
   - {fileID: 476786997}
   - {fileID: 523901321}
   - {fileID: 1728399781}
+  - {fileID: 217624237}

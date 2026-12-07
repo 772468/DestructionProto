@@ -13,6 +13,7 @@ GameObject:
   - component: {fileID: 3271410049104163992}
   - component: {fileID: 7193237079298509070}
   - component: {fileID: 4515212358417148174}
+  - component: {fileID: 519827268009100852}
   m_Layer: 0
   m_Name: Bench_cell.078
   m_TagString: Untagged
@@ -129,6 +130,28 @@ Rigidbody:
   m_Interpolate: 0
   m_Constraints: 0
   m_CollisionDetection: 0
+--- !u!64 &519827268009100852
+MeshCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 254582244179143088}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 0
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 5
+  m_Convex: 1
+  m_CookingOptions: 30
+  m_Mesh: {fileID: -888330903143312474, guid: 9fec57360a217934cb0e7c87589c4556, type: 3}
 --- !u!1 &291965725630977552
 GameObject:
   m_ObjectHideFlags: 0
@@ -142,6 +165,7 @@ GameObject:
   - component: {fileID: 8351936229362872644}
   - component: {fileID: 6327492139205214573}
   - component: {fileID: 5724885641931456531}
+  - component: {fileID: 5337833669556867796}
   m_Layer: 0
   m_Name: Bench_cell.014
   m_TagString: Untagged
@@ -258,6 +282,28 @@ Rigidbody:
   m_Interpolate: 0
   m_Constraints: 0
   m_CollisionDetection: 0
+--- !u!64 &5337833669556867796
+MeshCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 291965725630977552}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 0
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 5
+  m_Convex: 1
+  m_CookingOptions: 30
+  m_Mesh: {fileID: 7841724792883890716, guid: 9fec57360a217934cb0e7c87589c4556, type: 3}
 --- !u!1 &387304664380268964
 GameObject:
   m_ObjectHideFlags: 0
@@ -271,6 +317,7 @@ GameObject:
   - component: {fileID: 6207475762750979700}
   - component: {fileID: 7340462017275351454}
   - component: {fileID: 5709168477947535414}
+  - component: {fileID: 678462577980739327}
   m_Layer: 0
   m_Name: Bench_cell.017
   m_TagString: Untagged
@@ -387,6 +434,28 @@ Rigidbody:
   m_Interpolate: 0
   m_Constraints: 0
   m_CollisionDetection: 0
+--- !u!64 &678462577980739327
+MeshCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 387304664380268964}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 0
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 5
+  m_Convex: 1
+  m_CookingOptions: 30
+  m_Mesh: {fileID: 8868469209084476424, guid: 9fec57360a217934cb0e7c87589c4556, type: 3}
 --- !u!1 &635293906212146005
 GameObject:
   m_ObjectHideFlags: 0
@@ -400,6 +469,7 @@ GameObject:
   - component: {fileID: 6389773398536202146}
   - component: {fileID: 5411028080823107842}
   - component: {fileID: 6013881148075598961}
+  - component: {fileID: 4884032556944131519}
   m_Layer: 0
   m_Name: Bench_cell.040
   m_TagString: Untagged
@@ -516,6 +586,28 @@ Rigidbody:
   m_Interpolate: 0
   m_Constraints: 0
   m_CollisionDetection: 0
+--- !u!64 &4884032556944131519
+MeshCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 635293906212146005}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 0
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 5
+  m_Convex: 1
+  m_CookingOptions: 30
+  m_Mesh: {fileID: -1515765755812194640, guid: 9fec57360a217934cb0e7c87589c4556, type: 3}
 --- !u!1 &780116312211806542
 GameObject:
   m_ObjectHideFlags: 0
@@ -529,6 +621,7 @@ GameObject:
   - component: {fileID: 788681786860294030}
   - component: {fileID: 6815237064091020069}
   - component: {fileID: 5540352642593272818}
+  - component: {fileID: 6655783764833002652}
   m_Layer: 0
   m_Name: Bench_cell.005
   m_TagString: Untagged
@@ -645,6 +738,28 @@ Rigidbody:
   m_Interpolate: 0
   m_Constraints: 0
   m_CollisionDetection: 0
+--- !u!64 &6655783764833002652
+MeshCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 780116312211806542}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 0
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 5
+  m_Convex: 1
+  m_CookingOptions: 30
+  m_Mesh: {fileID: -4035452064084012874, guid: 9fec57360a217934cb0e7c87589c4556, type: 3}
 --- !u!1 &1022975761354299310
 GameObject:
   m_ObjectHideFlags: 0
@@ -658,6 +773,7 @@ GameObject:
   - component: {fileID: 8093756638761838619}
   - component: {fileID: 6409643413626718474}
   - component: {fileID: 8139794520456167112}
+  - component: {fileID: 3431396560179816476}
   m_Layer: 0
   m_Name: Bench_cell.080
   m_TagString: Untagged
@@ -774,6 +890,28 @@ Rigidbody:
   m_Interpolate: 0
   m_Constraints: 0
   m_CollisionDetection: 0
+--- !u!64 &3431396560179816476
+MeshCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1022975761354299310}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 0
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 5
+  m_Convex: 1
+  m_CookingOptions: 30
+  m_Mesh: {fileID: 2722999905455473568, guid: 9fec57360a217934cb0e7c87589c4556, type: 3}
 --- !u!1 &1071584916902949572
 GameObject:
   m_ObjectHideFlags: 0
@@ -787,6 +925,7 @@ GameObject:
   - component: {fileID: 7534617738543810348}
   - component: {fileID: 7009876701206564105}
   - component: {fileID: 3204729123152114988}
+  - component: {fileID: 3826331473137055908}
   m_Layer: 0
   m_Name: Bench_cell.065
   m_TagString: Untagged
@@ -903,6 +1042,28 @@ Rigidbody:
   m_Interpolate: 0
   m_Constraints: 0
   m_CollisionDetection: 0
+--- !u!64 &3826331473137055908
+MeshCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1071584916902949572}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 0
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 5
+  m_Convex: 1
+  m_CookingOptions: 30
+  m_Mesh: {fileID: 1119269295992403499, guid: 9fec57360a217934cb0e7c87589c4556, type: 3}
 --- !u!1 &1079940063579373923
 GameObject:
   m_ObjectHideFlags: 0
@@ -916,6 +1077,7 @@ GameObject:
   - component: {fileID: 9031746048720048787}
   - component: {fileID: 6404448722550966556}
   - component: {fileID: 1576365799481021426}
+  - component: {fileID: 5451697556577860870}
   m_Layer: 0
   m_Name: Bench_cell.048
   m_TagString: Untagged
@@ -1032,6 +1194,28 @@ Rigidbody:
   m_Interpolate: 0
   m_Constraints: 0
   m_CollisionDetection: 0
+--- !u!64 &5451697556577860870
+MeshCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1079940063579373923}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 0
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 5
+  m_Convex: 1
+  m_CookingOptions: 30
+  m_Mesh: {fileID: -8822552627793062136, guid: 9fec57360a217934cb0e7c87589c4556, type: 3}
 --- !u!1 &1269045645431820150
 GameObject:
   m_ObjectHideFlags: 0
@@ -1045,6 +1229,7 @@ GameObject:
   - component: {fileID: 603404351721099166}
   - component: {fileID: 2606233587636657888}
   - component: {fileID: 5558602158004504371}
+  - component: {fileID: 865511302639100773}
   m_Layer: 0
   m_Name: Bench_cell.082
   m_TagString: Untagged
@@ -1161,6 +1346,28 @@ Rigidbody:
   m_Interpolate: 0
   m_Constraints: 0
   m_CollisionDetection: 0
+--- !u!64 &865511302639100773
+MeshCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1269045645431820150}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 0
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 5
+  m_Convex: 1
+  m_CookingOptions: 30
+  m_Mesh: {fileID: 6474008769044269699, guid: 9fec57360a217934cb0e7c87589c4556, type: 3}
 --- !u!1 &1277521993759625213
 GameObject:
   m_ObjectHideFlags: 0
@@ -1174,6 +1381,7 @@ GameObject:
   - component: {fileID: 1450130440265600297}
   - component: {fileID: 9075093699233004357}
   - component: {fileID: 6733004650763015372}
+  - component: {fileID: 2801341582573169874}
   m_Layer: 0
   m_Name: Bench_cell.032
   m_TagString: Untagged
@@ -1290,6 +1498,28 @@ Rigidbody:
   m_Interpolate: 0
   m_Constraints: 0
   m_CollisionDetection: 0
+--- !u!64 &2801341582573169874
+MeshCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1277521993759625213}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 0
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 5
+  m_Convex: 1
+  m_CookingOptions: 30
+  m_Mesh: {fileID: -4732311592245307386, guid: 9fec57360a217934cb0e7c87589c4556, type: 3}
 --- !u!1 &1370250799521261099
 GameObject:
   m_ObjectHideFlags: 0
@@ -1303,6 +1533,7 @@ GameObject:
   - component: {fileID: 8284645119094519274}
   - component: {fileID: 769844181812600359}
   - component: {fileID: 7519932870732833246}
+  - component: {fileID: 7988968857254797937}
   m_Layer: 0
   m_Name: Bench_cell.071
   m_TagString: Untagged
@@ -1419,6 +1650,28 @@ Rigidbody:
   m_Interpolate: 0
   m_Constraints: 0
   m_CollisionDetection: 0
+--- !u!64 &7988968857254797937
+MeshCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1370250799521261099}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 0
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 5
+  m_Convex: 1
+  m_CookingOptions: 30
+  m_Mesh: {fileID: -2908876692444628551, guid: 9fec57360a217934cb0e7c87589c4556, type: 3}
 --- !u!1 &1561184401924572428
 GameObject:
   m_ObjectHideFlags: 0
@@ -1432,6 +1685,7 @@ GameObject:
   - component: {fileID: 3361625146314415319}
   - component: {fileID: 3913077447371220977}
   - component: {fileID: 2646428708482253127}
+  - component: {fileID: 2550356463719333839}
   m_Layer: 0
   m_Name: Bench_cell.044
   m_TagString: Untagged
@@ -1548,6 +1802,28 @@ Rigidbody:
   m_Interpolate: 0
   m_Constraints: 0
   m_CollisionDetection: 0
+--- !u!64 &2550356463719333839
+MeshCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1561184401924572428}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 0
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 5
+  m_Convex: 1
+  m_CookingOptions: 30
+  m_Mesh: {fileID: -933524913710858234, guid: 9fec57360a217934cb0e7c87589c4556, type: 3}
 --- !u!1 &1623118409909472654
 GameObject:
   m_ObjectHideFlags: 0
@@ -1561,6 +1837,7 @@ GameObject:
   - component: {fileID: 7727715604190278170}
   - component: {fileID: 3576992022642579209}
   - component: {fileID: 7188019075522598595}
+  - component: {fileID: 4840239542810106561}
   m_Layer: 0
   m_Name: Bench_cell.058
   m_TagString: Untagged
@@ -1677,6 +1954,28 @@ Rigidbody:
   m_Interpolate: 0
   m_Constraints: 0
   m_CollisionDetection: 0
+--- !u!64 &4840239542810106561
+MeshCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1623118409909472654}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 0
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 5
+  m_Convex: 1
+  m_CookingOptions: 30
+  m_Mesh: {fileID: -8339479685022479152, guid: 9fec57360a217934cb0e7c87589c4556, type: 3}
 --- !u!1 &1658842727133021173
 GameObject:
   m_ObjectHideFlags: 0
@@ -1690,6 +1989,7 @@ GameObject:
   - component: {fileID: 5887083491394746158}
   - component: {fileID: 959941390733078819}
   - component: {fileID: 1609279340568270315}
+  - component: {fileID: 3454816901151960993}
   m_Layer: 0
   m_Name: Bench_cell.003
   m_TagString: Untagged
@@ -1806,6 +2106,28 @@ Rigidbody:
   m_Interpolate: 0
   m_Constraints: 0
   m_CollisionDetection: 0
+--- !u!64 &3454816901151960993
+MeshCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1658842727133021173}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 0
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 5
+  m_Convex: 1
+  m_CookingOptions: 30
+  m_Mesh: {fileID: 194825268812978199, guid: 9fec57360a217934cb0e7c87589c4556, type: 3}
 --- !u!1 &1884382485653261050
 GameObject:
   m_ObjectHideFlags: 0
@@ -1819,6 +2141,7 @@ GameObject:
   - component: {fileID: 7793375212466275739}
   - component: {fileID: 8441456032228877592}
   - component: {fileID: 1002495108534898694}
+  - component: {fileID: 190679956909861686}
   m_Layer: 0
   m_Name: Bench_cell.050
   m_TagString: Untagged
@@ -1935,6 +2258,28 @@ Rigidbody:
   m_Interpolate: 0
   m_Constraints: 0
   m_CollisionDetection: 0
+--- !u!64 &190679956909861686
+MeshCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1884382485653261050}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 0
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 5
+  m_Convex: 1
+  m_CookingOptions: 30
+  m_Mesh: {fileID: -7700143802266083940, guid: 9fec57360a217934cb0e7c87589c4556, type: 3}
 --- !u!1 &1935127115895282975
 GameObject:
   m_ObjectHideFlags: 0
@@ -1948,6 +2293,7 @@ GameObject:
   - component: {fileID: 6164794032538128604}
   - component: {fileID: 6018845205320034814}
   - component: {fileID: 999853500336878822}
+  - component: {fileID: 3115878408594037739}
   m_Layer: 0
   m_Name: Bench_cell.074
   m_TagString: Untagged
@@ -2064,6 +2410,28 @@ Rigidbody:
   m_Interpolate: 0
   m_Constraints: 0
   m_CollisionDetection: 0
+--- !u!64 &3115878408594037739
+MeshCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1935127115895282975}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 0
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 5
+  m_Convex: 1
+  m_CookingOptions: 30
+  m_Mesh: {fileID: 8477996451922035726, guid: 9fec57360a217934cb0e7c87589c4556, type: 3}
 --- !u!1 &2087081910547072076
 GameObject:
   m_ObjectHideFlags: 0
@@ -2077,6 +2445,7 @@ GameObject:
   - component: {fileID: 1170751577484784544}
   - component: {fileID: 2604077632144752694}
   - component: {fileID: 6741953638698843004}
+  - component: {fileID: 4826861561759185574}
   m_Layer: 0
   m_Name: Bench_cell.057
   m_TagString: Untagged
@@ -2193,6 +2562,28 @@ Rigidbody:
   m_Interpolate: 0
   m_Constraints: 0
   m_CollisionDetection: 0
+--- !u!64 &4826861561759185574
+MeshCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2087081910547072076}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 0
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 5
+  m_Convex: 1
+  m_CookingOptions: 30
+  m_Mesh: {fileID: -5675619697508270283, guid: 9fec57360a217934cb0e7c87589c4556, type: 3}
 --- !u!1 &2134753747440857051
 GameObject:
   m_ObjectHideFlags: 0
@@ -2208,7 +2599,7 @@ GameObject:
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
-  m_IsActive: 0
+  m_IsActive: 1
 --- !u!4 &288083895170118559
 Transform:
   m_ObjectHideFlags: 0
@@ -2321,6 +2712,7 @@ GameObject:
   - component: {fileID: 8682569085980849689}
   - component: {fileID: 3579354990747835510}
   - component: {fileID: 5840275352288701115}
+  - component: {fileID: 7042806142575406512}
   m_Layer: 0
   m_Name: Bench_cell.030
   m_TagString: Untagged
@@ -2437,6 +2829,28 @@ Rigidbody:
   m_Interpolate: 0
   m_Constraints: 0
   m_CollisionDetection: 0
+--- !u!64 &7042806142575406512
+MeshCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2331955762062118098}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 0
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 5
+  m_Convex: 1
+  m_CookingOptions: 30
+  m_Mesh: {fileID: -6005214640342095091, guid: 9fec57360a217934cb0e7c87589c4556, type: 3}
 --- !u!1 &2433420311995795125
 GameObject:
   m_ObjectHideFlags: 0
@@ -2450,6 +2864,7 @@ GameObject:
   - component: {fileID: 4209379550585772713}
   - component: {fileID: 7128980728315525595}
   - component: {fileID: 9087149205271848822}
+  - component: {fileID: 6928995368771025493}
   m_Layer: 0
   m_Name: Bench_cell
   m_TagString: Untagged
@@ -2566,6 +2981,28 @@ Rigidbody:
   m_Interpolate: 0
   m_Constraints: 0
   m_CollisionDetection: 0
+--- !u!64 &6928995368771025493
+MeshCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2433420311995795125}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 0
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 5
+  m_Convex: 1
+  m_CookingOptions: 30
+  m_Mesh: {fileID: -1024254624441112054, guid: 9fec57360a217934cb0e7c87589c4556, type: 3}
 --- !u!1 &2482500153449629732
 GameObject:
   m_ObjectHideFlags: 0
@@ -2579,6 +3016,7 @@ GameObject:
   - component: {fileID: 8230849542337821107}
   - component: {fileID: 856553180808668914}
   - component: {fileID: 6161408549096138124}
+  - component: {fileID: 5347672236459203098}
   m_Layer: 0
   m_Name: Bench_cell.062
   m_TagString: Untagged
@@ -2695,6 +3133,28 @@ Rigidbody:
   m_Interpolate: 0
   m_Constraints: 0
   m_CollisionDetection: 0
+--- !u!64 &5347672236459203098
+MeshCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2482500153449629732}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 0
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 5
+  m_Convex: 1
+  m_CookingOptions: 30
+  m_Mesh: {fileID: -8077464967258741092, guid: 9fec57360a217934cb0e7c87589c4556, type: 3}
 --- !u!1 &2483060511748942985
 GameObject:
   m_ObjectHideFlags: 0
@@ -2708,6 +3168,7 @@ GameObject:
   - component: {fileID: 6467798375108811562}
   - component: {fileID: 1655957689956952599}
   - component: {fileID: 1773640621562398797}
+  - component: {fileID: 4156288212891863526}
   m_Layer: 0
   m_Name: Bench_cell.006
   m_TagString: Untagged
@@ -2824,6 +3285,28 @@ Rigidbody:
   m_Interpolate: 0
   m_Constraints: 0
   m_CollisionDetection: 0
+--- !u!64 &4156288212891863526
+MeshCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2483060511748942985}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 0
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 5
+  m_Convex: 1
+  m_CookingOptions: 30
+  m_Mesh: {fileID: 6565828788599833901, guid: 9fec57360a217934cb0e7c87589c4556, type: 3}
 --- !u!1 &2499168497046594391
 GameObject:
   m_ObjectHideFlags: 0
@@ -2837,6 +3320,7 @@ GameObject:
   - component: {fileID: 6600445915567956032}
   - component: {fileID: 8781529827885968540}
   - component: {fileID: 530946677632328891}
+  - component: {fileID: 3858041889848980738}
   m_Layer: 0
   m_Name: Bench_cell.011
   m_TagString: Untagged
@@ -2953,6 +3437,28 @@ Rigidbody:
   m_Interpolate: 0
   m_Constraints: 0
   m_CollisionDetection: 0
+--- !u!64 &3858041889848980738
+MeshCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2499168497046594391}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 0
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 5
+  m_Convex: 1
+  m_CookingOptions: 30
+  m_Mesh: {fileID: -948504811007714097, guid: 9fec57360a217934cb0e7c87589c4556, type: 3}
 --- !u!1 &2645299622933733398
 GameObject:
   m_ObjectHideFlags: 0
@@ -2966,6 +3472,7 @@ GameObject:
   - component: {fileID: 6886653315482765977}
   - component: {fileID: 6778170498850812223}
   - component: {fileID: 5089904327554054731}
+  - component: {fileID: 1207725140093649026}
   m_Layer: 0
   m_Name: Bench_cell.051
   m_TagString: Untagged
@@ -3082,6 +3589,28 @@ Rigidbody:
   m_Interpolate: 0
   m_Constraints: 0
   m_CollisionDetection: 0
+--- !u!64 &1207725140093649026
+MeshCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2645299622933733398}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 0
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 5
+  m_Convex: 1
+  m_CookingOptions: 30
+  m_Mesh: {fileID: -7038001099364981944, guid: 9fec57360a217934cb0e7c87589c4556, type: 3}
 --- !u!1 &2693026828796237736
 GameObject:
   m_ObjectHideFlags: 0
@@ -3095,6 +3624,7 @@ GameObject:
   - component: {fileID: 7478761352962807755}
   - component: {fileID: 7134895369084445799}
   - component: {fileID: 510097746556948180}
+  - component: {fileID: 7078828669735768900}
   m_Layer: 0
   m_Name: Bench_cell.076
   m_TagString: Untagged
@@ -3211,6 +3741,28 @@ Rigidbody:
   m_Interpolate: 0
   m_Constraints: 0
   m_CollisionDetection: 0
+--- !u!64 &7078828669735768900
+MeshCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2693026828796237736}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 0
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 5
+  m_Convex: 1
+  m_CookingOptions: 30
+  m_Mesh: {fileID: 6215940748497900490, guid: 9fec57360a217934cb0e7c87589c4556, type: 3}
 --- !u!1 &3298443725316349308
 GameObject:
   m_ObjectHideFlags: 0
@@ -3224,6 +3776,7 @@ GameObject:
   - component: {fileID: 1891308383306860544}
   - component: {fileID: 528749198450546058}
   - component: {fileID: 6053467941444949709}
+  - component: {fileID: 639603642787325580}
   m_Layer: 0
   m_Name: Bench_cell.081
   m_TagString: Untagged
@@ -3340,6 +3893,28 @@ Rigidbody:
   m_Interpolate: 0
   m_Constraints: 0
   m_CollisionDetection: 0
+--- !u!64 &639603642787325580
+MeshCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 3298443725316349308}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 0
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 5
+  m_Convex: 1
+  m_CookingOptions: 30
+  m_Mesh: {fileID: 3359955355868949158, guid: 9fec57360a217934cb0e7c87589c4556, type: 3}
 --- !u!1 &3395657620685853261
 GameObject:
   m_ObjectHideFlags: 0
@@ -3353,6 +3928,7 @@ GameObject:
   - component: {fileID: 2353154291135117032}
   - component: {fileID: 2563529228339108873}
   - component: {fileID: 2457034582202412402}
+  - component: {fileID: 578987366071939506}
   m_Layer: 0
   m_Name: Bench_cell.042
   m_TagString: Untagged
@@ -3469,6 +4045,28 @@ Rigidbody:
   m_Interpolate: 0
   m_Constraints: 0
   m_CollisionDetection: 0
+--- !u!64 &578987366071939506
+MeshCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 3395657620685853261}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 0
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 5
+  m_Convex: 1
+  m_CookingOptions: 30
+  m_Mesh: {fileID: 95566850803443637, guid: 9fec57360a217934cb0e7c87589c4556, type: 3}
 --- !u!1 &3463975182507783131
 GameObject:
   m_ObjectHideFlags: 0
@@ -3482,6 +4080,7 @@ GameObject:
   - component: {fileID: 5302912356622648637}
   - component: {fileID: 2143098224809951714}
   - component: {fileID: 7793253153878486759}
+  - component: {fileID: 5035047157401551514}
   m_Layer: 0
   m_Name: Bench_cell.004
   m_TagString: Untagged
@@ -3598,6 +4197,28 @@ Rigidbody:
   m_Interpolate: 0
   m_Constraints: 0
   m_CollisionDetection: 0
+--- !u!64 &5035047157401551514
+MeshCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 3463975182507783131}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 0
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 5
+  m_Convex: 1
+  m_CookingOptions: 30
+  m_Mesh: {fileID: -452071763377341684, guid: 9fec57360a217934cb0e7c87589c4556, type: 3}
 --- !u!1 &3469858955679351567
 GameObject:
   m_ObjectHideFlags: 0
@@ -3611,6 +4232,7 @@ GameObject:
   - component: {fileID: 517599119917118951}
   - component: {fileID: 8764319780980663138}
   - component: {fileID: 4259200192186383179}
+  - component: {fileID: 3902043085587451376}
   m_Layer: 0
   m_Name: Bench_cell.055
   m_TagString: Untagged
@@ -3727,6 +4349,28 @@ Rigidbody:
   m_Interpolate: 0
   m_Constraints: 0
   m_CollisionDetection: 0
+--- !u!64 &3902043085587451376
+MeshCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 3469858955679351567}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 0
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 5
+  m_Convex: 1
+  m_CookingOptions: 30
+  m_Mesh: {fileID: -9197275727417132954, guid: 9fec57360a217934cb0e7c87589c4556, type: 3}
 --- !u!1 &3487450001678125113
 GameObject:
   m_ObjectHideFlags: 0
@@ -3740,6 +4384,7 @@ GameObject:
   - component: {fileID: 8084240568867661191}
   - component: {fileID: 7702280009392607021}
   - component: {fileID: 5177120391797359216}
+  - component: {fileID: 7091066268502285152}
   m_Layer: 0
   m_Name: Bench_cell.036
   m_TagString: Untagged
@@ -3856,6 +4501,28 @@ Rigidbody:
   m_Interpolate: 0
   m_Constraints: 0
   m_CollisionDetection: 0
+--- !u!64 &7091066268502285152
+MeshCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 3487450001678125113}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 0
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 5
+  m_Convex: 1
+  m_CookingOptions: 30
+  m_Mesh: {fileID: 6658282833612390405, guid: 9fec57360a217934cb0e7c87589c4556, type: 3}
 --- !u!1 &3584502420322166744
 GameObject:
   m_ObjectHideFlags: 0
@@ -3869,6 +4536,7 @@ GameObject:
   - component: {fileID: 607620556264673810}
   - component: {fileID: 7263975730277018087}
   - component: {fileID: 4122580459995376928}
+  - component: {fileID: 3483479946867939726}
   m_Layer: 0
   m_Name: Bench_cell.031
   m_TagString: Untagged
@@ -3985,6 +4653,28 @@ Rigidbody:
   m_Interpolate: 0
   m_Constraints: 0
   m_CollisionDetection: 0
+--- !u!64 &3483479946867939726
+MeshCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 3584502420322166744}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 0
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 5
+  m_Convex: 1
+  m_CookingOptions: 30
+  m_Mesh: {fileID: -7590045495127877428, guid: 9fec57360a217934cb0e7c87589c4556, type: 3}
 --- !u!1 &3650252975526474376
 GameObject:
   m_ObjectHideFlags: 0
@@ -3998,6 +4688,7 @@ GameObject:
   - component: {fileID: 1709067224686523410}
   - component: {fileID: 5532424054591743865}
   - component: {fileID: 3550565554273277393}
+  - component: {fileID: 7030115588470599670}
   m_Layer: 0
   m_Name: Bench_cell.061
   m_TagString: Untagged
@@ -4114,6 +4805,28 @@ Rigidbody:
   m_Interpolate: 0
   m_Constraints: 0
   m_CollisionDetection: 0
+--- !u!64 &7030115588470599670
+MeshCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 3650252975526474376}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 0
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 5
+  m_Convex: 1
+  m_CookingOptions: 30
+  m_Mesh: {fileID: 6811383692646874169, guid: 9fec57360a217934cb0e7c87589c4556, type: 3}
 --- !u!1 &3654558835124775580
 GameObject:
   m_ObjectHideFlags: 0
@@ -4127,6 +4840,7 @@ GameObject:
   - component: {fileID: 9100661057662448893}
   - component: {fileID: 5072275533464127192}
   - component: {fileID: 2378681432629758568}
+  - component: {fileID: 8775382557316782005}
   m_Layer: 0
   m_Name: Bench_cell.027
   m_TagString: Untagged
@@ -4243,6 +4957,28 @@ Rigidbody:
   m_Interpolate: 0
   m_Constraints: 0
   m_CollisionDetection: 0
+--- !u!64 &8775382557316782005
+MeshCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 3654558835124775580}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 0
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 5
+  m_Convex: 1
+  m_CookingOptions: 30
+  m_Mesh: {fileID: 5096436497347960872, guid: 9fec57360a217934cb0e7c87589c4556, type: 3}
 --- !u!1 &3730346319552880116
 GameObject:
   m_ObjectHideFlags: 0
@@ -4269,7 +5005,7 @@ Transform:
   m_GameObject: {fileID: 3730346319552880116}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: -1.873, y: -0.136, z: 0.040528}
+  m_LocalPosition: {x: -4.14, y: 0.24, z: 0.040528}
   m_LocalScale: {x: 0.26638, y: 0.26638, z: 0.26638}
   m_ConstrainProportionsScale: 0
   m_Children:
@@ -4290,9 +5026,11 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   playerInput: {fileID: 1781555164194001046, guid: 052faaac586de48259a63d0c4782560b, type: 3}
-  currentCube: {fileID: 6529276806371698651}
-  fracturedCube: {fileID: 2134753747440857051}
-  PlayerCapsule: {fileID: 0}
+  currentObject: {fileID: 6529276806371698651}
+  fracturedObject: {fileID: 2134753747440857051}
+  LayerToHit:
+    serializedVersion: 2
+    m_Bits: 0
 --- !u!1 &4070899056327230670
 GameObject:
   m_ObjectHideFlags: 0
@@ -4306,6 +5044,7 @@ GameObject:
   - component: {fileID: 6232170718733030287}
   - component: {fileID: 5014985022989039186}
   - component: {fileID: 8041184480138297593}
+  - component: {fileID: 6886630894418462758}
   m_Layer: 0
   m_Name: Bench_cell.068
   m_TagString: Untagged
@@ -4422,6 +5161,28 @@ Rigidbody:
   m_Interpolate: 0
   m_Constraints: 0
   m_CollisionDetection: 0
+--- !u!64 &6886630894418462758
+MeshCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 4070899056327230670}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 0
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 5
+  m_Convex: 1
+  m_CookingOptions: 30
+  m_Mesh: {fileID: 2298471537356991086, guid: 9fec57360a217934cb0e7c87589c4556, type: 3}
 --- !u!1 &4121260597989766171
 GameObject:
   m_ObjectHideFlags: 0
@@ -4435,6 +5196,7 @@ GameObject:
   - component: {fileID: 3983455792556291827}
   - component: {fileID: 467120284486543051}
   - component: {fileID: 8580327806772883217}
+  - component: {fileID: 6953829769278916576}
   m_Layer: 0
   m_Name: Bench_cell.012
   m_TagString: Untagged
@@ -4551,6 +5313,28 @@ Rigidbody:
   m_Interpolate: 0
   m_Constraints: 0
   m_CollisionDetection: 0
+--- !u!64 &6953829769278916576
+MeshCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 4121260597989766171}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 0
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 5
+  m_Convex: 1
+  m_CookingOptions: 30
+  m_Mesh: {fileID: -8825108021940207856, guid: 9fec57360a217934cb0e7c87589c4556, type: 3}
 --- !u!1 &4279934074862239273
 GameObject:
   m_ObjectHideFlags: 0
@@ -4564,6 +5348,7 @@ GameObject:
   - component: {fileID: 4865496443657159555}
   - component: {fileID: 3233486327921864189}
   - component: {fileID: 1697603819116400708}
+  - component: {fileID: 3750449966955460929}
   m_Layer: 0
   m_Name: Bench_cell.047
   m_TagString: Untagged
@@ -4680,6 +5465,28 @@ Rigidbody:
   m_Interpolate: 0
   m_Constraints: 0
   m_CollisionDetection: 0
+--- !u!64 &3750449966955460929
+MeshCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 4279934074862239273}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 0
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 5
+  m_Convex: 1
+  m_CookingOptions: 30
+  m_Mesh: {fileID: 7416777789124999381, guid: 9fec57360a217934cb0e7c87589c4556, type: 3}
 --- !u!1 &4530501143023119020
 GameObject:
   m_ObjectHideFlags: 0
@@ -4693,6 +5500,7 @@ GameObject:
   - component: {fileID: 1652660272447587183}
   - component: {fileID: 601456431159741152}
   - component: {fileID: 1354010891864455286}
+  - component: {fileID: 2641741657073589781}
   m_Layer: 0
   m_Name: Bench_cell.083
   m_TagString: Untagged
@@ -4809,6 +5617,28 @@ Rigidbody:
   m_Interpolate: 0
   m_Constraints: 0
   m_CollisionDetection: 0
+--- !u!64 &2641741657073589781
+MeshCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 4530501143023119020}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 0
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 5
+  m_Convex: 1
+  m_CookingOptions: 30
+  m_Mesh: {fileID: 7195192243908020314, guid: 9fec57360a217934cb0e7c87589c4556, type: 3}
 --- !u!1 &4740290383007985341
 GameObject:
   m_ObjectHideFlags: 0
@@ -4822,6 +5652,7 @@ GameObject:
   - component: {fileID: 4632654486133678664}
   - component: {fileID: 681170377009617297}
   - component: {fileID: 4792176175313673389}
+  - component: {fileID: 2645816004563854561}
   m_Layer: 0
   m_Name: Bench_cell.023
   m_TagString: Untagged
@@ -4938,6 +5769,28 @@ Rigidbody:
   m_Interpolate: 0
   m_Constraints: 0
   m_CollisionDetection: 0
+--- !u!64 &2645816004563854561
+MeshCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 4740290383007985341}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 0
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 5
+  m_Convex: 1
+  m_CookingOptions: 30
+  m_Mesh: {fileID: -5620630553514313521, guid: 9fec57360a217934cb0e7c87589c4556, type: 3}
 --- !u!1 &4858922242801941200
 GameObject:
   m_ObjectHideFlags: 0
@@ -4951,6 +5804,7 @@ GameObject:
   - component: {fileID: 2203903545170348519}
   - component: {fileID: 5990310172022310608}
   - component: {fileID: 4169682786755777482}
+  - component: {fileID: 4123844375763637654}
   m_Layer: 0
   m_Name: Bench_cell.069
   m_TagString: Untagged
@@ -5067,6 +5921,28 @@ Rigidbody:
   m_Interpolate: 0
   m_Constraints: 0
   m_CollisionDetection: 0
+--- !u!64 &4123844375763637654
+MeshCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 4858922242801941200}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 0
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 5
+  m_Convex: 1
+  m_CookingOptions: 30
+  m_Mesh: {fileID: -766405322667080245, guid: 9fec57360a217934cb0e7c87589c4556, type: 3}
 --- !u!1 &4875156886454886783
 GameObject:
   m_ObjectHideFlags: 0
@@ -5080,6 +5956,7 @@ GameObject:
   - component: {fileID: 5220213714585865967}
   - component: {fileID: 4810074022406814360}
   - component: {fileID: 8013926182849667160}
+  - component: {fileID: 8619469983705344020}
   m_Layer: 0
   m_Name: Bench_cell.056
   m_TagString: Untagged
@@ -5196,6 +6073,28 @@ Rigidbody:
   m_Interpolate: 0
   m_Constraints: 0
   m_CollisionDetection: 0
+--- !u!64 &8619469983705344020
+MeshCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 4875156886454886783}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 0
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 5
+  m_Convex: 1
+  m_CookingOptions: 30
+  m_Mesh: {fileID: 5229806561252242985, guid: 9fec57360a217934cb0e7c87589c4556, type: 3}
 --- !u!1 &4902010886173601793
 GameObject:
   m_ObjectHideFlags: 0
@@ -5209,6 +6108,7 @@ GameObject:
   - component: {fileID: 2894896926588037173}
   - component: {fileID: 3118502119066796904}
   - component: {fileID: 6002658558680995771}
+  - component: {fileID: 5943561958928944125}
   m_Layer: 0
   m_Name: Bench_cell.034
   m_TagString: Untagged
@@ -5325,6 +6225,28 @@ Rigidbody:
   m_Interpolate: 0
   m_Constraints: 0
   m_CollisionDetection: 0
+--- !u!64 &5943561958928944125
+MeshCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 4902010886173601793}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 0
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 5
+  m_Convex: 1
+  m_CookingOptions: 30
+  m_Mesh: {fileID: -5181002587790096461, guid: 9fec57360a217934cb0e7c87589c4556, type: 3}
 --- !u!1 &4995651768066236500
 GameObject:
   m_ObjectHideFlags: 0
@@ -5338,6 +6260,7 @@ GameObject:
   - component: {fileID: 6385040342200187925}
   - component: {fileID: 313684679765604223}
   - component: {fileID: 6741516347825840918}
+  - component: {fileID: 882219940538536785}
   m_Layer: 0
   m_Name: Bench_cell.029
   m_TagString: Untagged
@@ -5454,6 +6377,28 @@ Rigidbody:
   m_Interpolate: 0
   m_Constraints: 0
   m_CollisionDetection: 0
+--- !u!64 &882219940538536785
+MeshCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 4995651768066236500}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 0
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 5
+  m_Convex: 1
+  m_CookingOptions: 30
+  m_Mesh: {fileID: 4435863481761659345, guid: 9fec57360a217934cb0e7c87589c4556, type: 3}
 --- !u!1 &5045495839009746908
 GameObject:
   m_ObjectHideFlags: 0
@@ -5467,6 +6412,7 @@ GameObject:
   - component: {fileID: 715626504508787819}
   - component: {fileID: 6719903352407700986}
   - component: {fileID: 3456345235127966892}
+  - component: {fileID: 3634315015246828886}
   m_Layer: 0
   m_Name: Bench_cell.073
   m_TagString: Untagged
@@ -5583,6 +6529,28 @@ Rigidbody:
   m_Interpolate: 0
   m_Constraints: 0
   m_CollisionDetection: 0
+--- !u!64 &3634315015246828886
+MeshCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 5045495839009746908}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 0
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 5
+  m_Convex: 1
+  m_CookingOptions: 30
+  m_Mesh: {fileID: 7421954277636141315, guid: 9fec57360a217934cb0e7c87589c4556, type: 3}
 --- !u!1 &5223914752499379328
 GameObject:
   m_ObjectHideFlags: 0
@@ -5596,6 +6564,7 @@ GameObject:
   - component: {fileID: 4453975400013823715}
   - component: {fileID: 4613527777264805451}
   - component: {fileID: 2689746769679599040}
+  - component: {fileID: 9052830456015461497}
   m_Layer: 0
   m_Name: Bench_cell.007
   m_TagString: Untagged
@@ -5712,6 +6681,28 @@ Rigidbody:
   m_Interpolate: 0
   m_Constraints: 0
   m_CollisionDetection: 0
+--- !u!64 &9052830456015461497
+MeshCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 5223914752499379328}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 0
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 5
+  m_Convex: 1
+  m_CookingOptions: 30
+  m_Mesh: {fileID: -5415688206398950592, guid: 9fec57360a217934cb0e7c87589c4556, type: 3}
 --- !u!1 &5251196916038986101
 GameObject:
   m_ObjectHideFlags: 0
@@ -5725,6 +6716,7 @@ GameObject:
   - component: {fileID: 855401776772619208}
   - component: {fileID: 858620127624177255}
   - component: {fileID: 311860993756275698}
+  - component: {fileID: 3467377095476246476}
   m_Layer: 0
   m_Name: Bench_cell.035
   m_TagString: Untagged
@@ -5841,6 +6833,28 @@ Rigidbody:
   m_Interpolate: 0
   m_Constraints: 0
   m_CollisionDetection: 0
+--- !u!64 &3467377095476246476
+MeshCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 5251196916038986101}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 0
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 5
+  m_Convex: 1
+  m_CookingOptions: 30
+  m_Mesh: {fileID: 1139670515909992289, guid: 9fec57360a217934cb0e7c87589c4556, type: 3}
 --- !u!1 &5514645865202799621
 GameObject:
   m_ObjectHideFlags: 0
@@ -5854,6 +6868,7 @@ GameObject:
   - component: {fileID: 3129450054636441735}
   - component: {fileID: 3656417921178036400}
   - component: {fileID: 6184758069349217319}
+  - component: {fileID: 1094517561571722545}
   m_Layer: 0
   m_Name: Bench_cell.038
   m_TagString: Untagged
@@ -5970,6 +6985,28 @@ Rigidbody:
   m_Interpolate: 0
   m_Constraints: 0
   m_CollisionDetection: 0
+--- !u!64 &1094517561571722545
+MeshCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 5514645865202799621}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 0
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 5
+  m_Convex: 1
+  m_CookingOptions: 30
+  m_Mesh: {fileID: -2518148681510008113, guid: 9fec57360a217934cb0e7c87589c4556, type: 3}
 --- !u!1 &5638292653077154140
 GameObject:
   m_ObjectHideFlags: 0
@@ -5983,6 +7020,7 @@ GameObject:
   - component: {fileID: 1407047818407791038}
   - component: {fileID: 3564536794344305836}
   - component: {fileID: 154279407732315918}
+  - component: {fileID: 4677452774020224596}
   m_Layer: 0
   m_Name: Bench_cell.022
   m_TagString: Untagged
@@ -6099,6 +7137,28 @@ Rigidbody:
   m_Interpolate: 0
   m_Constraints: 0
   m_CollisionDetection: 0
+--- !u!64 &4677452774020224596
+MeshCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 5638292653077154140}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 0
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 5
+  m_Convex: 1
+  m_CookingOptions: 30
+  m_Mesh: {fileID: 8091153906249163855, guid: 9fec57360a217934cb0e7c87589c4556, type: 3}
 --- !u!1 &5724895817138488263
 GameObject:
   m_ObjectHideFlags: 0
@@ -6112,6 +7172,7 @@ GameObject:
   - component: {fileID: 7368568017570868501}
   - component: {fileID: 8224278951110575063}
   - component: {fileID: 3733744026950437379}
+  - component: {fileID: 6359704181149601451}
   m_Layer: 0
   m_Name: Bench_cell.024
   m_TagString: Untagged
@@ -6228,6 +7289,28 @@ Rigidbody:
   m_Interpolate: 0
   m_Constraints: 0
   m_CollisionDetection: 0
+--- !u!64 &6359704181149601451
+MeshCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 5724895817138488263}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 0
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 5
+  m_Convex: 1
+  m_CookingOptions: 30
+  m_Mesh: {fileID: -1366513514644154802, guid: 9fec57360a217934cb0e7c87589c4556, type: 3}
 --- !u!1 &5730084990944984278
 GameObject:
   m_ObjectHideFlags: 0
@@ -6241,6 +7324,7 @@ GameObject:
   - component: {fileID: 2240858995388807846}
   - component: {fileID: 490355510270479938}
   - component: {fileID: 5014740025510824741}
+  - component: {fileID: 1759884184815348804}
   m_Layer: 0
   m_Name: Bench_cell.070
   m_TagString: Untagged
@@ -6357,6 +7441,28 @@ Rigidbody:
   m_Interpolate: 0
   m_Constraints: 0
   m_CollisionDetection: 0
+--- !u!64 &1759884184815348804
+MeshCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 5730084990944984278}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 0
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 5
+  m_Convex: 1
+  m_CookingOptions: 30
+  m_Mesh: {fileID: -2683033355361886907, guid: 9fec57360a217934cb0e7c87589c4556, type: 3}
 --- !u!1 &5733813568291665222
 GameObject:
   m_ObjectHideFlags: 0
@@ -6370,6 +7476,7 @@ GameObject:
   - component: {fileID: 7957590100467307716}
   - component: {fileID: 4044616099547863425}
   - component: {fileID: 6685942769636859951}
+  - component: {fileID: 8370840034872000435}
   m_Layer: 0
   m_Name: Bench_cell.021
   m_TagString: Untagged
@@ -6486,6 +7593,28 @@ Rigidbody:
   m_Interpolate: 0
   m_Constraints: 0
   m_CollisionDetection: 0
+--- !u!64 &8370840034872000435
+MeshCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 5733813568291665222}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 0
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 5
+  m_Convex: 1
+  m_CookingOptions: 30
+  m_Mesh: {fileID: -2252139475877462824, guid: 9fec57360a217934cb0e7c87589c4556, type: 3}
 --- !u!1 &5904115248636286994
 GameObject:
   m_ObjectHideFlags: 0
@@ -6499,6 +7628,7 @@ GameObject:
   - component: {fileID: 6459764342654371067}
   - component: {fileID: 937856796790616197}
   - component: {fileID: 5961062836725134433}
+  - component: {fileID: 7761470819779463638}
   m_Layer: 0
   m_Name: Bench_cell.054
   m_TagString: Untagged
@@ -6615,6 +7745,28 @@ Rigidbody:
   m_Interpolate: 0
   m_Constraints: 0
   m_CollisionDetection: 0
+--- !u!64 &7761470819779463638
+MeshCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 5904115248636286994}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 0
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 5
+  m_Convex: 1
+  m_CookingOptions: 30
+  m_Mesh: {fileID: 6737133437987195222, guid: 9fec57360a217934cb0e7c87589c4556, type: 3}
 --- !u!1 &5956766248908116508
 GameObject:
   m_ObjectHideFlags: 0
@@ -6628,6 +7780,7 @@ GameObject:
   - component: {fileID: 5916604183258981338}
   - component: {fileID: 7756332012513201790}
   - component: {fileID: 8068278637005096378}
+  - component: {fileID: 8958977736791098499}
   m_Layer: 0
   m_Name: Bench_cell.045
   m_TagString: Untagged
@@ -6744,6 +7897,28 @@ Rigidbody:
   m_Interpolate: 0
   m_Constraints: 0
   m_CollisionDetection: 0
+--- !u!64 &8958977736791098499
+MeshCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 5956766248908116508}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 0
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 5
+  m_Convex: 1
+  m_CookingOptions: 30
+  m_Mesh: {fileID: 8273855342506770808, guid: 9fec57360a217934cb0e7c87589c4556, type: 3}
 --- !u!1 &5957008872716213858
 GameObject:
   m_ObjectHideFlags: 0
@@ -6757,6 +7932,7 @@ GameObject:
   - component: {fileID: 7446568750814942465}
   - component: {fileID: 4867855336039337378}
   - component: {fileID: 4730804070705468756}
+  - component: {fileID: 4545326593716445001}
   m_Layer: 0
   m_Name: Bench_cell.008
   m_TagString: Untagged
@@ -6873,6 +8049,28 @@ Rigidbody:
   m_Interpolate: 0
   m_Constraints: 0
   m_CollisionDetection: 0
+--- !u!64 &4545326593716445001
+MeshCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 5957008872716213858}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 0
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 5
+  m_Convex: 1
+  m_CookingOptions: 30
+  m_Mesh: {fileID: 8292331156347255805, guid: 9fec57360a217934cb0e7c87589c4556, type: 3}
 --- !u!1 &6440258471651447916
 GameObject:
   m_ObjectHideFlags: 0
@@ -6886,6 +8084,7 @@ GameObject:
   - component: {fileID: 1731848663162233156}
   - component: {fileID: 3350709178227223260}
   - component: {fileID: 8579460071564697053}
+  - component: {fileID: 7757008084648504274}
   m_Layer: 0
   m_Name: Bench_cell.013
   m_TagString: Untagged
@@ -7002,6 +8201,28 @@ Rigidbody:
   m_Interpolate: 0
   m_Constraints: 0
   m_CollisionDetection: 0
+--- !u!64 &7757008084648504274
+MeshCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 6440258471651447916}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 0
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 5
+  m_Convex: 1
+  m_CookingOptions: 30
+  m_Mesh: {fileID: -6492012180499832091, guid: 9fec57360a217934cb0e7c87589c4556, type: 3}
 --- !u!1 &6529276806371698651
 GameObject:
   m_ObjectHideFlags: 0
@@ -7101,6 +8322,7 @@ GameObject:
   - component: {fileID: 4760320924858437869}
   - component: {fileID: 7295052420845147123}
   - component: {fileID: 6985976237035230228}
+  - component: {fileID: 7291869137321985589}
   m_Layer: 0
   m_Name: Bench_cell.066
   m_TagString: Untagged
@@ -7217,6 +8439,28 @@ Rigidbody:
   m_Interpolate: 0
   m_Constraints: 0
   m_CollisionDetection: 0
+--- !u!64 &7291869137321985589
+MeshCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 6561896508854655093}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 0
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 5
+  m_Convex: 1
+  m_CookingOptions: 30
+  m_Mesh: {fileID: -7129512001700648494, guid: 9fec57360a217934cb0e7c87589c4556, type: 3}
 --- !u!1 &6583186284737021591
 GameObject:
   m_ObjectHideFlags: 0
@@ -7230,6 +8474,7 @@ GameObject:
   - component: {fileID: 2908164703312606512}
   - component: {fileID: 6949712171170257827}
   - component: {fileID: 8277751913324343192}
+  - component: {fileID: 6141798689724200163}
   m_Layer: 0
   m_Name: Bench_cell.079
   m_TagString: Untagged
@@ -7346,6 +8591,28 @@ Rigidbody:
   m_Interpolate: 0
   m_Constraints: 0
   m_CollisionDetection: 0
+--- !u!64 &6141798689724200163
+MeshCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 6583186284737021591}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 0
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 5
+  m_Convex: 1
+  m_CookingOptions: 30
+  m_Mesh: {fileID: -792227368568480674, guid: 9fec57360a217934cb0e7c87589c4556, type: 3}
 --- !u!1 &6747488044177862508
 GameObject:
   m_ObjectHideFlags: 0
@@ -7359,6 +8626,7 @@ GameObject:
   - component: {fileID: 9126871803538571084}
   - component: {fileID: 2240962341028926309}
   - component: {fileID: 8312579631065087385}
+  - component: {fileID: 6176035515090551710}
   m_Layer: 0
   m_Name: Bench_cell.067
   m_TagString: Untagged
@@ -7475,6 +8743,28 @@ Rigidbody:
   m_Interpolate: 0
   m_Constraints: 0
   m_CollisionDetection: 0
+--- !u!64 &6176035515090551710
+MeshCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 6747488044177862508}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 0
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 5
+  m_Convex: 1
+  m_CookingOptions: 30
+  m_Mesh: {fileID: 4117578993425955604, guid: 9fec57360a217934cb0e7c87589c4556, type: 3}
 --- !u!1 &6893547801004200770
 GameObject:
   m_ObjectHideFlags: 0
@@ -7488,6 +8778,7 @@ GameObject:
   - component: {fileID: 8176916365904699064}
   - component: {fileID: 3218657475332248338}
   - component: {fileID: 1080813376047999859}
+  - component: {fileID: 4875179190611971192}
   m_Layer: 0
   m_Name: Bench_cell.063
   m_TagString: Untagged
@@ -7604,6 +8895,28 @@ Rigidbody:
   m_Interpolate: 0
   m_Constraints: 0
   m_CollisionDetection: 0
+--- !u!64 &4875179190611971192
+MeshCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 6893547801004200770}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 0
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 5
+  m_Convex: 1
+  m_CookingOptions: 30
+  m_Mesh: {fileID: -4436708530015599690, guid: 9fec57360a217934cb0e7c87589c4556, type: 3}
 --- !u!1 &6936197517579268649
 GameObject:
   m_ObjectHideFlags: 0
@@ -7617,6 +8930,7 @@ GameObject:
   - component: {fileID: 4581740069817636048}
   - component: {fileID: 8109326300837720757}
   - component: {fileID: 3084498267933218440}
+  - component: {fileID: 7250625884100409277}
   m_Layer: 0
   m_Name: Bench_cell.026
   m_TagString: Untagged
@@ -7733,6 +9047,28 @@ Rigidbody:
   m_Interpolate: 0
   m_Constraints: 0
   m_CollisionDetection: 0
+--- !u!64 &7250625884100409277
+MeshCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 6936197517579268649}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 0
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 5
+  m_Convex: 1
+  m_CookingOptions: 30
+  m_Mesh: {fileID: 9191259277709598367, guid: 9fec57360a217934cb0e7c87589c4556, type: 3}
 --- !u!1 &7039495613149162535
 GameObject:
   m_ObjectHideFlags: 0
@@ -7746,6 +9082,7 @@ GameObject:
   - component: {fileID: 5894114828717049508}
   - component: {fileID: 1417127905281138517}
   - component: {fileID: 7079652708159930277}
+  - component: {fileID: 2620010266176412108}
   m_Layer: 0
   m_Name: Bench_cell.075
   m_TagString: Untagged
@@ -7862,6 +9199,28 @@ Rigidbody:
   m_Interpolate: 0
   m_Constraints: 0
   m_CollisionDetection: 0
+--- !u!64 &2620010266176412108
+MeshCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 7039495613149162535}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 0
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 5
+  m_Convex: 1
+  m_CookingOptions: 30
+  m_Mesh: {fileID: 3067199926342841090, guid: 9fec57360a217934cb0e7c87589c4556, type: 3}
 --- !u!1 &7049866688134822433
 GameObject:
   m_ObjectHideFlags: 0
@@ -7875,6 +9234,7 @@ GameObject:
   - component: {fileID: 845511560668244631}
   - component: {fileID: 8612607045886005177}
   - component: {fileID: 6738242029480184601}
+  - component: {fileID: 8232385872578194837}
   m_Layer: 0
   m_Name: Bench_cell.002
   m_TagString: Untagged
@@ -7991,6 +9351,28 @@ Rigidbody:
   m_Interpolate: 0
   m_Constraints: 0
   m_CollisionDetection: 0
+--- !u!64 &8232385872578194837
+MeshCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 7049866688134822433}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 0
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 5
+  m_Convex: 1
+  m_CookingOptions: 30
+  m_Mesh: {fileID: -8826182859512450603, guid: 9fec57360a217934cb0e7c87589c4556, type: 3}
 --- !u!1 &7056484034458697436
 GameObject:
   m_ObjectHideFlags: 0
@@ -8004,6 +9386,7 @@ GameObject:
   - component: {fileID: 7925884524760924049}
   - component: {fileID: 6654971526728965887}
   - component: {fileID: 1138197504121510278}
+  - component: {fileID: 1218408413818454351}
   m_Layer: 0
   m_Name: Bench_cell.052
   m_TagString: Untagged
@@ -8120,6 +9503,28 @@ Rigidbody:
   m_Interpolate: 0
   m_Constraints: 0
   m_CollisionDetection: 0
+--- !u!64 &1218408413818454351
+MeshCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 7056484034458697436}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 0
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 5
+  m_Convex: 1
+  m_CookingOptions: 30
+  m_Mesh: {fileID: -4308187101480967282, guid: 9fec57360a217934cb0e7c87589c4556, type: 3}
 --- !u!1 &7083671516963598057
 GameObject:
   m_ObjectHideFlags: 0
@@ -8133,6 +9538,7 @@ GameObject:
   - component: {fileID: 2451390246224355859}
   - component: {fileID: 3452070796732579230}
   - component: {fileID: 717083906570694}
+  - component: {fileID: 1264347728614204562}
   m_Layer: 0
   m_Name: Bench_cell.059
   m_TagString: Untagged
@@ -8249,6 +9655,28 @@ Rigidbody:
   m_Interpolate: 0
   m_Constraints: 0
   m_CollisionDetection: 0
+--- !u!64 &1264347728614204562
+MeshCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 7083671516963598057}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 0
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 5
+  m_Convex: 1
+  m_CookingOptions: 30
+  m_Mesh: {fileID: -7519979486944764174, guid: 9fec57360a217934cb0e7c87589c4556, type: 3}
 --- !u!1 &7102897137946070618
 GameObject:
   m_ObjectHideFlags: 0
@@ -8262,6 +9690,7 @@ GameObject:
   - component: {fileID: 7427171640595309590}
   - component: {fileID: 7375322829740355088}
   - component: {fileID: 7605401733005975783}
+  - component: {fileID: 6878359702367065768}
   m_Layer: 0
   m_Name: Bench_cell.039
   m_TagString: Untagged
@@ -8378,6 +9807,28 @@ Rigidbody:
   m_Interpolate: 0
   m_Constraints: 0
   m_CollisionDetection: 0
+--- !u!64 &6878359702367065768
+MeshCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 7102897137946070618}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 0
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 5
+  m_Convex: 1
+  m_CookingOptions: 30
+  m_Mesh: {fileID: 4256703553598175963, guid: 9fec57360a217934cb0e7c87589c4556, type: 3}
 --- !u!1 &7160166182213866976
 GameObject:
   m_ObjectHideFlags: 0
@@ -8391,6 +9842,7 @@ GameObject:
   - component: {fileID: 2188425596907308064}
   - component: {fileID: 3133433891797992512}
   - component: {fileID: 3978846693470619774}
+  - component: {fileID: 4439417210885028309}
   m_Layer: 0
   m_Name: Bench_cell.018
   m_TagString: Untagged
@@ -8507,6 +9959,28 @@ Rigidbody:
   m_Interpolate: 0
   m_Constraints: 0
   m_CollisionDetection: 0
+--- !u!64 &4439417210885028309
+MeshCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 7160166182213866976}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 0
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 5
+  m_Convex: 1
+  m_CookingOptions: 30
+  m_Mesh: {fileID: 7784021240832385923, guid: 9fec57360a217934cb0e7c87589c4556, type: 3}
 --- !u!1 &7295389412109933488
 GameObject:
   m_ObjectHideFlags: 0
@@ -8520,6 +9994,7 @@ GameObject:
   - component: {fileID: 2635706416008813864}
   - component: {fileID: 8233135180428125423}
   - component: {fileID: 7084361284831228274}
+  - component: {fileID: 2713877271700956404}
   m_Layer: 0
   m_Name: Bench_cell.041
   m_TagString: Untagged
@@ -8636,6 +10111,28 @@ Rigidbody:
   m_Interpolate: 0
   m_Constraints: 0
   m_CollisionDetection: 0
+--- !u!64 &2713877271700956404
+MeshCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 7295389412109933488}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 0
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 5
+  m_Convex: 1
+  m_CookingOptions: 30
+  m_Mesh: {fileID: 8752892152581512379, guid: 9fec57360a217934cb0e7c87589c4556, type: 3}
 --- !u!1 &7317096469248124951
 GameObject:
   m_ObjectHideFlags: 0
@@ -8649,6 +10146,7 @@ GameObject:
   - component: {fileID: 4011844544216460016}
   - component: {fileID: 284858814702370123}
   - component: {fileID: 9043185756644796221}
+  - component: {fileID: 4479075826734933148}
   m_Layer: 0
   m_Name: Bench_cell.028
   m_TagString: Untagged
@@ -8765,6 +10263,28 @@ Rigidbody:
   m_Interpolate: 0
   m_Constraints: 0
   m_CollisionDetection: 0
+--- !u!64 &4479075826734933148
+MeshCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 7317096469248124951}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 0
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 5
+  m_Convex: 1
+  m_CookingOptions: 30
+  m_Mesh: {fileID: 213800573033248442, guid: 9fec57360a217934cb0e7c87589c4556, type: 3}
 --- !u!1 &7644356521261977017
 GameObject:
   m_ObjectHideFlags: 0
@@ -8778,6 +10298,7 @@ GameObject:
   - component: {fileID: 924195503537876930}
   - component: {fileID: 5440475289073444682}
   - component: {fileID: 4715452830574824910}
+  - component: {fileID: 3630791667173735688}
   m_Layer: 0
   m_Name: Bench_cell.001
   m_TagString: Untagged
@@ -8894,6 +10415,28 @@ Rigidbody:
   m_Interpolate: 0
   m_Constraints: 0
   m_CollisionDetection: 0
+--- !u!64 &3630791667173735688
+MeshCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 7644356521261977017}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 0
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 5
+  m_Convex: 1
+  m_CookingOptions: 30
+  m_Mesh: {fileID: 8559322373128204702, guid: 9fec57360a217934cb0e7c87589c4556, type: 3}
 --- !u!1 &7668370265082032022
 GameObject:
   m_ObjectHideFlags: 0
@@ -8907,6 +10450,7 @@ GameObject:
   - component: {fileID: 6182249817067337137}
   - component: {fileID: 399903098840312408}
   - component: {fileID: 7867724304417902008}
+  - component: {fileID: 4053642202086690022}
   m_Layer: 0
   m_Name: Bench_cell.077
   m_TagString: Untagged
@@ -9023,6 +10567,28 @@ Rigidbody:
   m_Interpolate: 0
   m_Constraints: 0
   m_CollisionDetection: 0
+--- !u!64 &4053642202086690022
+MeshCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 7668370265082032022}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 0
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 5
+  m_Convex: 1
+  m_CookingOptions: 30
+  m_Mesh: {fileID: 5203602538592471773, guid: 9fec57360a217934cb0e7c87589c4556, type: 3}
 --- !u!1 &7743333474624368287
 GameObject:
   m_ObjectHideFlags: 0
@@ -9036,6 +10602,7 @@ GameObject:
   - component: {fileID: 1312877727576196024}
   - component: {fileID: 7313853055127962641}
   - component: {fileID: 4223317592858150481}
+  - component: {fileID: 5501356612437433610}
   m_Layer: 0
   m_Name: Bench_cell.049
   m_TagString: Untagged
@@ -9152,6 +10719,28 @@ Rigidbody:
   m_Interpolate: 0
   m_Constraints: 0
   m_CollisionDetection: 0
+--- !u!64 &5501356612437433610
+MeshCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 7743333474624368287}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 0
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 5
+  m_Convex: 1
+  m_CookingOptions: 30
+  m_Mesh: {fileID: 2732019309460562, guid: 9fec57360a217934cb0e7c87589c4556, type: 3}
 --- !u!1 &7918254633239734548
 GameObject:
   m_ObjectHideFlags: 0
@@ -9165,6 +10754,7 @@ GameObject:
   - component: {fileID: 181050539529408785}
   - component: {fileID: 8791564575617585128}
   - component: {fileID: 5063281740852261290}
+  - component: {fileID: 4091480383395711736}
   m_Layer: 0
   m_Name: Bench_cell.037
   m_TagString: Untagged
@@ -9281,6 +10871,28 @@ Rigidbody:
   m_Interpolate: 0
   m_Constraints: 0
   m_CollisionDetection: 0
+--- !u!64 &4091480383395711736
+MeshCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 7918254633239734548}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 0
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 5
+  m_Convex: 1
+  m_CookingOptions: 30
+  m_Mesh: {fileID: -1589263934424687280, guid: 9fec57360a217934cb0e7c87589c4556, type: 3}
 --- !u!1 &7941875170989364449
 GameObject:
   m_ObjectHideFlags: 0
@@ -9294,6 +10906,7 @@ GameObject:
   - component: {fileID: 7763836890638819607}
   - component: {fileID: 7049531126402021409}
   - component: {fileID: 28360790935362047}
+  - component: {fileID: 8263617445706607380}
   m_Layer: 0
   m_Name: Bench_cell.019
   m_TagString: Untagged
@@ -9410,6 +11023,28 @@ Rigidbody:
   m_Interpolate: 0
   m_Constraints: 0
   m_CollisionDetection: 0
+--- !u!64 &8263617445706607380
+MeshCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 7941875170989364449}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 0
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 5
+  m_Convex: 1
+  m_CookingOptions: 30
+  m_Mesh: {fileID: -1842364355345110256, guid: 9fec57360a217934cb0e7c87589c4556, type: 3}
 --- !u!1 &7947642485539381534
 GameObject:
   m_ObjectHideFlags: 0
@@ -9423,6 +11058,7 @@ GameObject:
   - component: {fileID: 286428732740982459}
   - component: {fileID: 6723895317596072926}
   - component: {fileID: 7477107306070986551}
+  - component: {fileID: 7732102202814014744}
   m_Layer: 0
   m_Name: Bench_cell.025
   m_TagString: Untagged
@@ -9539,6 +11175,28 @@ Rigidbody:
   m_Interpolate: 0
   m_Constraints: 0
   m_CollisionDetection: 0
+--- !u!64 &7732102202814014744
+MeshCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 7947642485539381534}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 0
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 5
+  m_Convex: 1
+  m_CookingOptions: 30
+  m_Mesh: {fileID: 502347959802838757, guid: 9fec57360a217934cb0e7c87589c4556, type: 3}
 --- !u!1 &7952406043953248254
 GameObject:
   m_ObjectHideFlags: 0
@@ -9552,6 +11210,7 @@ GameObject:
   - component: {fileID: 7636860358001112617}
   - component: {fileID: 1794395815819889783}
   - component: {fileID: 8145563836832604497}
+  - component: {fileID: 8605358441519949531}
   m_Layer: 0
   m_Name: Bench_cell.010
   m_TagString: Untagged
@@ -9668,6 +11327,28 @@ Rigidbody:
   m_Interpolate: 0
   m_Constraints: 0
   m_CollisionDetection: 0
+--- !u!64 &8605358441519949531
+MeshCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 7952406043953248254}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 0
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 5
+  m_Convex: 1
+  m_CookingOptions: 30
+  m_Mesh: {fileID: 3366997148958157685, guid: 9fec57360a217934cb0e7c87589c4556, type: 3}
 --- !u!1 &8094840874495111785
 GameObject:
   m_ObjectHideFlags: 0
@@ -9681,6 +11362,7 @@ GameObject:
   - component: {fileID: 1280181546295232200}
   - component: {fileID: 8215948951951475836}
   - component: {fileID: 344545327772369457}
+  - component: {fileID: 8542814052373989319}
   m_Layer: 0
   m_Name: Bench_cell.046
   m_TagString: Untagged
@@ -9797,6 +11479,28 @@ Rigidbody:
   m_Interpolate: 0
   m_Constraints: 0
   m_CollisionDetection: 0
+--- !u!64 &8542814052373989319
+MeshCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 8094840874495111785}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 0
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 5
+  m_Convex: 1
+  m_CookingOptions: 30
+  m_Mesh: {fileID: 4836564509198465551, guid: 9fec57360a217934cb0e7c87589c4556, type: 3}
 --- !u!1 &8272458021333366688
 GameObject:
   m_ObjectHideFlags: 0
@@ -9810,6 +11514,7 @@ GameObject:
   - component: {fileID: 1610708366075958357}
   - component: {fileID: 3919602502845607172}
   - component: {fileID: 6904822302134856543}
+  - component: {fileID: 6385611076235829131}
   m_Layer: 0
   m_Name: Bench_cell.015
   m_TagString: Untagged
@@ -9926,6 +11631,28 @@ Rigidbody:
   m_Interpolate: 0
   m_Constraints: 0
   m_CollisionDetection: 0
+--- !u!64 &6385611076235829131
+MeshCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 8272458021333366688}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 0
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 5
+  m_Convex: 1
+  m_CookingOptions: 30
+  m_Mesh: {fileID: -5176295344832536010, guid: 9fec57360a217934cb0e7c87589c4556, type: 3}
 --- !u!1 &8352890044510863889
 GameObject:
   m_ObjectHideFlags: 0
@@ -9939,6 +11666,7 @@ GameObject:
   - component: {fileID: 2004473853298473867}
   - component: {fileID: 7188307259688903911}
   - component: {fileID: 2255385214329399590}
+  - component: {fileID: 3006980215175357537}
   m_Layer: 0
   m_Name: Bench_cell.020
   m_TagString: Untagged
@@ -10055,6 +11783,28 @@ Rigidbody:
   m_Interpolate: 0
   m_Constraints: 0
   m_CollisionDetection: 0
+--- !u!64 &3006980215175357537
+MeshCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 8352890044510863889}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 0
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 5
+  m_Convex: 1
+  m_CookingOptions: 30
+  m_Mesh: {fileID: -8853250811773980122, guid: 9fec57360a217934cb0e7c87589c4556, type: 3}
 --- !u!1 &8413918833160876096
 GameObject:
   m_ObjectHideFlags: 0
@@ -10068,6 +11818,7 @@ GameObject:
   - component: {fileID: 3220363081916475081}
   - component: {fileID: 6305940434854509372}
   - component: {fileID: 7992399577784469928}
+  - component: {fileID: 5812111412483137492}
   m_Layer: 0
   m_Name: Bench_cell.072
   m_TagString: Untagged
@@ -10184,6 +11935,28 @@ Rigidbody:
   m_Interpolate: 0
   m_Constraints: 0
   m_CollisionDetection: 0
+--- !u!64 &5812111412483137492
+MeshCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 8413918833160876096}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 0
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 5
+  m_Convex: 1
+  m_CookingOptions: 30
+  m_Mesh: {fileID: -8742375089385497709, guid: 9fec57360a217934cb0e7c87589c4556, type: 3}
 --- !u!1 &8414499837473324180
 GameObject:
   m_ObjectHideFlags: 0
@@ -10197,6 +11970,7 @@ GameObject:
   - component: {fileID: 354227548961664328}
   - component: {fileID: 315009420837755061}
   - component: {fileID: 7102859153406075891}
+  - component: {fileID: 6073689740470035660}
   m_Layer: 0
   m_Name: Bench_cell.016
   m_TagString: Untagged
@@ -10313,6 +12087,28 @@ Rigidbody:
   m_Interpolate: 0
   m_Constraints: 0
   m_CollisionDetection: 0
+--- !u!64 &6073689740470035660
+MeshCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 8414499837473324180}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 0
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 5
+  m_Convex: 1
+  m_CookingOptions: 30
+  m_Mesh: {fileID: 6383699559109714843, guid: 9fec57360a217934cb0e7c87589c4556, type: 3}
 --- !u!1 &8448931432175084324
 GameObject:
   m_ObjectHideFlags: 0
@@ -10326,6 +12122,7 @@ GameObject:
   - component: {fileID: 7976930909482995465}
   - component: {fileID: 1047041311296792584}
   - component: {fileID: 126495232965183624}
+  - component: {fileID: 7514779370207521567}
   m_Layer: 0
   m_Name: Bench_cell.060
   m_TagString: Untagged
@@ -10442,6 +12239,28 @@ Rigidbody:
   m_Interpolate: 0
   m_Constraints: 0
   m_CollisionDetection: 0
+--- !u!64 &7514779370207521567
+MeshCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 8448931432175084324}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 0
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 5
+  m_Convex: 1
+  m_CookingOptions: 30
+  m_Mesh: {fileID: 7515160392401499587, guid: 9fec57360a217934cb0e7c87589c4556, type: 3}
 --- !u!1 &8688027003512080460
 GameObject:
   m_ObjectHideFlags: 0
@@ -10455,6 +12274,7 @@ GameObject:
   - component: {fileID: 222018512585598196}
   - component: {fileID: 1897985298267097246}
   - component: {fileID: 111289513181477881}
+  - component: {fileID: 4441679076317775856}
   m_Layer: 0
   m_Name: Bench_cell.053
   m_TagString: Untagged
@@ -10571,6 +12391,28 @@ Rigidbody:
   m_Interpolate: 0
   m_Constraints: 0
   m_CollisionDetection: 0
+--- !u!64 &4441679076317775856
+MeshCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 8688027003512080460}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 0
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 5
+  m_Convex: 1
+  m_CookingOptions: 30
+  m_Mesh: {fileID: -1264380093468853816, guid: 9fec57360a217934cb0e7c87589c4556, type: 3}
 --- !u!1 &8699355023436746827
 GameObject:
   m_ObjectHideFlags: 0
@@ -10584,6 +12426,7 @@ GameObject:
   - component: {fileID: 819042415062344600}
   - component: {fileID: 8203523597086940780}
   - component: {fileID: 3696098766115951596}
+  - component: {fileID: 2303703145749914209}
   m_Layer: 0
   m_Name: Bench_cell.064
   m_TagString: Untagged
@@ -10700,6 +12543,28 @@ Rigidbody:
   m_Interpolate: 0
   m_Constraints: 0
   m_CollisionDetection: 0
+--- !u!64 &2303703145749914209
+MeshCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 8699355023436746827}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 0
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 5
+  m_Convex: 1
+  m_CookingOptions: 30
+  m_Mesh: {fileID: 452304472971054397, guid: 9fec57360a217934cb0e7c87589c4556, type: 3}
 --- !u!1 &8777349022131714250
 GameObject:
   m_ObjectHideFlags: 0
@@ -10713,6 +12578,7 @@ GameObject:
   - component: {fileID: 9209997082797527602}
   - component: {fileID: 682062610836857313}
   - component: {fileID: 5616446433437674888}
+  - component: {fileID: 8389859282567038125}
   m_Layer: 0
   m_Name: Bench_cell.043
   m_TagString: Untagged
@@ -10829,6 +12695,28 @@ Rigidbody:
   m_Interpolate: 0
   m_Constraints: 0
   m_CollisionDetection: 0
+--- !u!64 &8389859282567038125
+MeshCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 8777349022131714250}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 0
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 5
+  m_Convex: 1
+  m_CookingOptions: 30
+  m_Mesh: {fileID: 5765273856662844277, guid: 9fec57360a217934cb0e7c87589c4556, type: 3}
 --- !u!1 &8874140738601350503
 GameObject:
   m_ObjectHideFlags: 0
@@ -10842,6 +12730,7 @@ GameObject:
   - component: {fileID: 5548682013671570280}
   - component: {fileID: 4714216823564761156}
   - component: {fileID: 1221236598579554362}
+  - component: {fileID: 269986707608517408}
   m_Layer: 0
   m_Name: Bench_cell.009
   m_TagString: Untagged
@@ -10958,6 +12847,28 @@ Rigidbody:
   m_Interpolate: 0
   m_Constraints: 0
   m_CollisionDetection: 0
+--- !u!64 &269986707608517408
+MeshCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 8874140738601350503}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 0
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 5
+  m_Convex: 1
+  m_CookingOptions: 30
+  m_Mesh: {fileID: 883789592456700690, guid: 9fec57360a217934cb0e7c87589c4556, type: 3}
 --- !u!1 &8890163642545133953
 GameObject:
   m_ObjectHideFlags: 0
@@ -10971,6 +12882,7 @@ GameObject:
   - component: {fileID: 6115780242397546859}
   - component: {fileID: 6318160462439995869}
   - component: {fileID: 413525906181655635}
+  - component: {fileID: 5575572455119193936}
   m_Layer: 0
   m_Name: Bench_cell.033
   m_TagString: Untagged
@@ -11087,3 +12999,25 @@ Rigidbody:
   m_Interpolate: 0
   m_Constraints: 0
   m_CollisionDetection: 0
+--- !u!64 &5575572455119193936
+MeshCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 8890163642545133953}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 0
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 5
+  m_Convex: 1
+  m_CookingOptions: 30
+  m_Mesh: {fileID: -8105879473932883167, guid: 9fec57360a217934cb0e7c87589c4556, type: 3}
