@@ -10,16 +10,14 @@ public class FractureTest : MonoBehaviour
     
     void Update()
     {
-        new Ray(transform.position, transform.forward);
-        Clicked();
+
+
     }
 
-    void Clicked()
+    public void FractureObject()
     {
-        if (Mouse.current.leftButton.wasPressedThisFrame)
-        {
-            currentObject.SetActive(false);
-            fracturedObject.SetActive(true);
-        }
+        currentObject.SetActive(false);
+        fracturedObject.SetActive(true);
+
     }
 }
