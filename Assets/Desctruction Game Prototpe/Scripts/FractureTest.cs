@@ -6,18 +6,14 @@ public class FractureTest : MonoBehaviour
     public InputActionReference playerInput;
     [SerializeField] GameObject currentObject;
     [SerializeField] GameObject fracturedObject;
-    public LayerMask LayerToHit;
-    
-    void Update()
-    {
+    [SerializeField] Component HitBox;
 
-
-    }
+   
 
     public void FractureObject()
     {
         currentObject.SetActive(false);
         fracturedObject.SetActive(true);
-
+        BoxCollider.Destroy(HitBox);
     }
 }
