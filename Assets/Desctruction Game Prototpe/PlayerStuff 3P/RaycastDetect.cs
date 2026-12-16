@@ -5,17 +5,18 @@ public class RaycastDetect : MonoBehaviour
 {
     [SerializeField] private float detectionDistance = 4f;
     [SerializeField] LayerMask layerMask;
-    [SerializeField] Transform raycastPos;
-    
+    [SerializeField] RaycastHit hit;
+    [SerializeField] GameObject origin;
+
     void Update()
     {
-        RaycastHit hit;
-        if(Physics.Raycast(transform.position, transform.forward, out hit, detectionDistance, layerMask ))
+        Debug.DrawRay(origin.transform.position, transform.forward * detectionDistance, Color.red);
+        if(Mouse.current.leftButton.wasPressedThisFrame)
         {
-            Debug.Log("Raycast has hit"+ hit.transform.name);
-            
-            if (Mouse.current.leftButton.wasPressedThisFrame)
+            Debug.Log("Ray was sent");
+            if (Physics.Raycast(origin.transform.position, transform.forward, out hit, detectionDistance, layerMask))
             {
+                Debug.Log("Raycast has hit" + hit.transform.name);
                 hit.transform.GetComponent<FractureScript>().FractureObject();
             }
         }

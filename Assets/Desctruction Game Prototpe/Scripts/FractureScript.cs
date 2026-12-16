@@ -12,8 +12,8 @@ public class FractureScript : MonoBehaviour
 
     public void FractureObject()
     {
-        Destroy(HitBox);
         currentObject.SetActive(false);
+        Destroy(HitBox);
         fracturedObject.SetActive(true);
     }    
     
